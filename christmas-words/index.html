@@ -90,39 +90,82 @@
 
       <!-- Zoho Campaigns form "Christmas Words Booklet Form" (list: Christmas Words), Raw HTML code from Zoho 29 Nov 2026,
            restyled. Posts to Zoho in a hidden frame; our own message shows after. -->
+      <!--Zoho Campaigns Web-Optin Form's Header Code (Website Code, 2 Dec 2026), same pattern as edelhollow.html -->
+      <script type="text/javascript" src="https://rvep-zcmp.maillist-manage.eu/js/optin.min.js" onload="setupSF('sf3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5','ZCFORMVIEW',false,'light',false,'0')"></script>
+      <script type="text/javascript">function runOnFormSubmit_sf3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5(th){};</script>
       <iframe name="_zcSignup" title="sign-up response" style="display:none;width:0;height:0;border:0;"></iframe>
+      <div id="sf3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5" data-type="signupform" style="opacity: 1;"><div id="customForm"><div name="SIGNUP_BODY">
+      <div id="Zc_SignupSuccess" style="display:none"><span id="signupSuccessMsg"></span></div>
+      <div id="errorMsgDiv" style="display:none">Please correct the marked field(s) below.</div>
       <form class="zform" method="POST" id="zcampaignOptinForm" action="https://rvep-zcmp.maillist-manage.eu/weboptin.zc" target="_zcSignup">
         <label for="FIRSTNAME" class="vh">First name</label>
         <input type="text" name="FIRSTNAME" id="FIRSTNAME" placeholder="First name" autocomplete="given-name">
         <label for="EMBED_FORM_EMAIL_LABEL" class="vh">Email</label>
         <input type="email" name="CONTACT_EMAIL" id="EMBED_FORM_EMAIL_LABEL" placeholder="Your email" autocomplete="email" required>
         <label class="consent"><input type="checkbox" id="cw-consent" required> <span>Yes, send me the booklet and the occasional email from Mossgrove Press. You can unsubscribe at any time. <a href="/privacy.html">Privacy</a></span></label>
-        <button class="btn" type="submit" id="zcWebOptin">Send me the booklet</button>
-        <input type="hidden" name="submitType" value="optinCustomView">
-        <input type="hidden" name="emailReportId" value="">
-        <input type="hidden" name="formType" value="QuickForm">
-        <input type="hidden" name="zx" value="14aefaacbd">
+        <button class="btn" type="button" name="SIGNUP_SUBMIT_BUTTON" id="zcWebOptin">Send me the booklet</button>
+        <input type="hidden" id="fieldBorder" value="">
+        <input type="hidden" id="submitType" name="submitType" value="optinCustomView">
+        <input type="hidden" id="emailReportId" name="emailReportId" value="">
+        <input type="hidden" id="formType" name="formType" value="QuickForm">
+        <input type="hidden" name="zx" id="cmpZuid" value="14aefaacbd">
         <input type="hidden" name="zcvers" value="2.0">
-        <input type="hidden" name="oldListIds" value="">
-        <input type="hidden" name="mode" value="OptinCreateView">
-        <input type="hidden" name="zcld" value="1405595b5eaab5d9">
-        <input type="hidden" name="zctd" value="1405595b5ea4f921">
-        <input type="hidden" name="zc_trackCode" value="ZCFORMVIEW">
-        <input type="hidden" name="zc_formIx" value="3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5">
-        <input type="hidden" name="scriptless" value="yes">
-        <input type="hidden" name="zc_spmSubmit" value="ZCSPMSUBMIT">
+        <input type="hidden" name="oldListIds" id="allCheckedListIds" value="">
+        <input type="hidden" id="mode" name="mode" value="OptinCreateView">
+        <input type="hidden" id="zcld" name="zcld" value="1405595b5eaab5d9">
+        <input type="hidden" id="zctd" name="zctd" value="1405595b5ea4f921">
+        <input type="hidden" id="document_domain" value="">
+        <input type="hidden" id="zc_Url" value="rvep-zcmp.maillist-manage.eu">
+        <input type="hidden" id="new_optin_response_in" value="0">
+        <input type="hidden" id="duplicate_optin_response_in" value="0">
+        <input type="hidden" name="zc_trackCode" id="zc_trackCode" value="ZCFORMVIEW">
+        <input type="hidden" id="zc_formIx" name="zc_formIx" value="3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5">
+        <input type="hidden" id="viewFrom" value="URL_ACTION">
+        <!-- 2 Dec 2026: the three codes Zoho's own hosted page sends (tpIx, custIx, cntrIx); without them Zoho does not file the sign-up under the list -->
+        <input type="hidden" id="zc3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5" value="3z70bf6ef154dc5f0b5d743116162753ab313c28e930b306ceae51c9380c3b291a">
+        <input type="hidden" id="zcCustIx" value="3z70bf6ef154dc5f0b5d743116162753abd478f5f0a75681903a6edae3ab68dfbf">
+        <input type="hidden" id="zcCntr3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5" value="3za3909bf2a330bf46412e10b2e6f8dea99fd8af380de12736424d1342a8713ae8">
+        <span style="display: none" id="dt_CONTACT_EMAIL">1,true,6,Contact Email,2</span>
+        <span style="display: none" id="dt_FIRSTNAME">1,false,1,First Name,2</span>
+        <span style="display: none" id="dt_LASTNAME">1,false,1,Last Name,2</span>
       </form>
+      </div></div>
+      <img src="https://rvep-zcmp.maillist-manage.eu/images/spacer.gif" id="refImage" onload="referenceSetter(this)" style="display:none;">
+      </div>
+      <input type="hidden" id="signupFormType" value="QuickForm_Vertical">
+      <div id="zcOptinOverLay" style="display:none"></div>
+      <div id="zcOptinSuccessPopup" style="display:none"><span id="closeSuccess"></span><div id="zcOptinSuccessPanel"></div></div>
+      <p class="small" id="cw-fail" hidden>Something went wrong. Please try again, or <a href="https://zcmp.eu/q3Zz" rel="noopener">sign up on this page</a>.</p>
       <div class="sent" id="cw-sent" hidden>
         <p><strong>Almost there!</strong> We've sent you a short email. Click the button in it, and your booklet is on its way.</p>
         <p class="small">Nothing after a few minutes? Peek in your spam folder.</p>
       </div>
       <script>
         (function(){
-          var f=document.getElementById('zcampaignOptinForm');
-          f.addEventListener('submit',function(){
-            // runs only when the browser's own checks passed (email filled in, box ticked)
-            setTimeout(function(){ f.hidden=true; document.getElementById('cw-sent').hidden=false; },300);
-          });
+          var FX='3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5';
+          var f=document.getElementById('zcampaignOptinForm'), btn=document.getElementById('zcWebOptin');
+          function fail(){ btn.disabled=false; btn.textContent='Send me the booklet'; document.getElementById('cw-fail').hidden=false; }
+          btn.addEventListener('click',function(e){
+            e.preventDefault(); e.stopImmediatePropagation();
+            if(!f.reportValidity()) return;           // email filled in, box ticked
+            btn.disabled=true; btn.textContent='Sending...';
+            // Same request Zoho's own sign-up page makes (optin.min.js saveOptin): GET with responseMode=inline and the list codes
+            var q=new URLSearchParams(new FormData(f));
+            q.append('responseMode','inline'); q.append('sourceURL',location.href);
+            q.append('tpIx',document.getElementById('zc'+FX).value);
+            q.append('custIx',document.getElementById('zcCustIx').value);
+            q.append('cntrIx',document.getElementById('zcCntr'+FX).value);
+            var x=new XMLHttpRequest();
+            x.open('GET','https://rvep-zcmp.maillist-manage.eu/weboptin.zc?'+q.toString(),true);
+            x.withCredentials=true;
+            x.onload=function(){
+              if(x.status==200 && x.responseText.indexOf('listId')>-1){ f.hidden=true; document.getElementById('cw-sent').hidden=false; }
+              else { fail(); }
+            };
+            x.onerror=fail;
+            x.send();
+          },true);
+          f.addEventListener('keypress',function(e){ if(e.keyCode==13){ e.preventDefault(); e.stopImmediatePropagation(); btn.click(); } },true);
         })();
       </script>
     </section>
