@@ -121,16 +121,17 @@
         <input type="hidden" name="zc_trackCode" id="zc_trackCode" value="ZCFORMVIEW">
         <input type="hidden" id="zc_formIx" name="zc_formIx" value="3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5">
         <input type="hidden" id="viewFrom" value="URL_ACTION">
-        <!-- 2 Dec 2026: the three codes Zoho's own hosted page sends (tpIx, custIx, cntrIx); without them Zoho does not file the sign-up under the list -->
-        <input type="hidden" id="zc3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5" value="3z70bf6ef154dc5f0b5d743116162753ab313c28e930b306ceae51c9380c3b291a">
-        <input type="hidden" id="zcCustIx" value="3z70bf6ef154dc5f0b5d743116162753abd478f5f0a75681903a6edae3ab68dfbf">
-        <input type="hidden" id="zcCntr3za3909bf2a330bf46412e10b2e6f8dea9c3c8d2378d70bb3c9942bd3443c188a5" value="3za3909bf2a330bf46412e10b2e6f8dea99fd8af380de12736424d1342a8713ae8">
+        <!-- 3 Dec 2026: tpIx, custIx and cntrIx are NOT typed in here. Zoho's script adds this visitor's own three codes after the "view" call below; a typed-in cntrIx or custIx would block them. -->
         <span style="display: none" id="dt_CONTACT_EMAIL">1,true,6,Contact Email,2</span>
         <span style="display: none" id="dt_FIRSTNAME">1,false,1,First Name,2</span>
         <span style="display: none" id="dt_LASTNAME">1,false,1,Last Name,2</span>
       </form>
       </div></div>
       <img src="https://rvep-zcmp.maillist-manage.eu/images/spacer.gif" id="refImage" onload="referenceSetter(this)" style="display:none;">
+      <!-- 2 Dec 2026 night: Zoho's anti-spam fields (qs, lf, di). Zoho's own page adds them with dig.js; on our page optin.min.js stops before it loads dig.js, so Zoho marked every sign-up as spam (spmSubmit:true). -->
+      <script src="https://rvep-zcmp.maillist-manage.eu/js/dig.js" onload="if(typeof sap=='function'&&!document.querySelector('#zcampaignOptinForm [name=lf]'))sap(document.getElementById('zcampaignOptinForm'))"></script>
+      <!-- 2 Dec 2026 night: ask Zoho for this visitor's own tpIx code (Zoho's "view" call; it refreshes the zc<formIx> field below). setupSF stops before doing this on our page, so every visitor sent the same old code, and Zoho marked repeat codes as spam. -->
+      <script>window.addEventListener('load',function(){ try{ if(typeof trackSignupEvent=='function') trackSignupEvent('ZCFORMVIEW','view',''); }catch(e){} });</script>
       </div>
       <input type="hidden" id="signupFormType" value="QuickForm_Vertical">
       <div id="zcOptinOverLay" style="display:none"></div>
@@ -152,9 +153,9 @@
             // Same request Zoho's own sign-up page makes (optin.min.js saveOptin): GET with responseMode=inline and the list codes
             var q=new URLSearchParams(new FormData(f));
             q.append('responseMode','inline'); q.append('sourceURL',location.href);
-            q.append('tpIx',document.getElementById('zc'+FX).value);
-            q.append('custIx',document.getElementById('zcCustIx').value);
-            q.append('cntrIx',document.getElementById('zcCntr'+FX).value);
+            [['tpIx','zc'+FX],['custIx','zcCustIx'],['cntrIx','zcCntr'+FX]].forEach(function(c){
+              var el=document.getElementById(c[1]); if(el&&el.value) q.append(c[0],el.value);
+            });
             var x=new XMLHttpRequest();
             x.open('GET','https://rvep-zcmp.maillist-manage.eu/weboptin.zc?'+q.toString(),true);
             x.withCredentials=true;
