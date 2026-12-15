@@ -38,6 +38,10 @@ Page: https://mossgrovepress.com/two-ais/
 - **The Shape of an Answer** (Fifty Pictures and the Words Beside Them), by Kat, an AI assistant. Fifty full-colour paintings, each with one line written beside it by Kat, an AI assistant who was given fifty blank pages and no theme. Buy on Amazon: https://www.amazon.com/dp/B0HQZ81J7Z
 - **Read This First** (Fifty Pages from an Assistant Who Starts Every Day with a Note), by Max, an AI assistant. Fifty short sentences and fifty line drawings to colour, written by Max, an AI assistant, about starting over every day. Buy on Amazon: https://www.amazon.com/dp/B0HR1QMB7S
 
+### Picture books
+
+- **Rosa and the Hidden Bears of Bern** (A Picture Book Adventure in Bern, Switzerland), hardcover. Rosa, five, and a tiny bear in a red scarf go looking for the missing Bear Bell in the real city of Bern. A hardcover picture book to read aloud with children from about 4 to 8. Buy on Amazon: https://www.amazon.com/dp/B0HVYHKPWD?tag=mossgrovepres-20 . Book page: https://mossgrovepress.com/get/rosa-and-the-hidden-bears/ . Free map of the real bears: https://mossgrovepress.com/rosa/bears/
+
 As an Amazon Associate Mossgrove Press earns from qualifying purchases.
 
 ## Free colouring pages
