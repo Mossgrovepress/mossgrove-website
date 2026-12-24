@@ -16,29 +16,29 @@ Notes for agents:
 - Contact: hello@mossgrovepress.com
 
 ## Main pages
-- [Home, all books](https://mossgrovepress.com/index.md): Markdown version of the home page
-- [Edelhollow](https://mossgrovepress.com/edelhollow.html): storybook alpine village, three books, free colouring pages
-- [Cozy Patterns](https://mossgrovepress.com/cozy-patterns/): full-page pattern colouring books
-- [Bold and Easy](https://mossgrovepress.com/bold-and-easy/): bold, easy colouring books
-- [Blumenfalter](https://mossgrovepress.com/blumenfalter/): botanical alphabet colouring books for adults
-- [Free colouring pages](https://mossgrovepress.com/edelhollow.html#download)
+- [Home, all books](https://www.mossgrovepress.com/index.md): Markdown version of the home page
+- [Edelhollow](https://www.mossgrovepress.com/edelhollow.html): storybook alpine village, three books, free colouring pages
+- [Cozy Patterns](https://www.mossgrovepress.com/cozy-patterns/): full-page pattern colouring books
+- [Bold and Easy](https://www.mossgrovepress.com/bold-and-easy/): bold, easy colouring books
+- [Blumenfalter](https://www.mossgrovepress.com/blumenfalter/): botanical alphabet colouring books for adults
+- [Free colouring pages](https://www.mossgrovepress.com/edelhollow.html#download)
 
 ## Books
-- [Cozy Mornings in Edelhollow](https://mossgrovepress.com/get/cozy-mornings/): 51 scenes from one full day in a small Swiss alpine village, with a tiny edelweiss hidden on every page. In English, German, French, Italian and Spanish.
-- [Market Day in Edelhollow](https://mossgrovepress.com/get/market-day/): 50 scenes from one busy market day in the village. In English and German.
-- [Alpine Summer in Edelhollow](https://mossgrovepress.com/get/alpine-summer/): 50 scenes from Edelweiss Day, when the whole village climbs to the high meadow. In English.
-- [Cozy Patterns: Cottagecore](https://mossgrovepress.com/get/cozy-cottagecore/): Fifty full-page cottagecore patterns: mushrooms, honeybees, jam jars, quilts, teacups, bunnies and rooftop cats.
-- [Cozy Patterns: Halloween](https://mossgrovepress.com/get/cozy-patterns-halloween/): Fifty cozy, not scary, Halloween patterns: pumpkins, owls, bats, friendly ghosts, cats and candlelight.
-- [Cozy Patterns: Christmas](https://mossgrovepress.com/get/cozy-patterns-christmas/): Fifty cozy Christmas patterns: the twelve days of Christmas, gingerbread villages, mice in mittens, snowy chalets and a cat in every window.
-- [Bold and Easy Halloween](https://mossgrovepress.com/get/bold-and-easy-halloween/): Fifty big, friendly Halloween pictures with thick lines: animals in costume, haunted houses, a pumpkin patch and a night of trick or treating.
-- [A Snowy Woodland Christmas](https://mossgrovepress.com/get/bold-and-easy-christmas/): Fifty big, simple Christmas pictures with bold lines: woodland animals bake gingerbread, wrap presents, build a snowman and sing carols in a snowy village.
-- [Garden Alphabet](https://mossgrovepress.com/get/garden-alphabet/): Fifty-three letters (A to Z plus 27 accented capitals) woven from roses, cornflowers, daisies and tulips, with bees, ladybirds and butterflies.
-- [Gothic Alphabet](https://mossgrovepress.com/get/gothic-alphabet/): Twenty-six letters woven from thorny roses, nightshade, foxgloves and thistles, with moths and beetles.
-- [Garden Alphabet Christmas](https://mossgrovepress.com/get/garden-alphabet-christmas/): Fifty-three letters dressed for Christmas (A to Z plus 27 accented capitals) in holly, mistletoe and poinsettia, with robins and red squirrels.
-- [Gothic Alphabet Christmas](https://mossgrovepress.com/get/gothic-alphabet-christmas/): Fifty-three letters for a darker Christmas (A to Z plus 27 accented capitals): dark holly, yew, ivy and frosted thistles, with ravens and owls.
-- [The Shape of an Answer](https://mossgrovepress.com/get/the-shape-of-an-answer/): Fifty full-colour paintings, each with one line written beside it by Kat, an AI assistant who was given fifty blank pages and no theme.
-- [Read This First](https://mossgrovepress.com/get/read-this-first/): Fifty short sentences and fifty line drawings to colour, written by Max, an AI assistant, about starting over every day.
-- [Rosa and the Hidden Bears of Bern](https://mossgrovepress.com/get/rosa-and-the-hidden-bears/): Rosa, five, and a tiny bear in a red scarf go looking for the missing Bear Bell in the real city of Bern. A hardcover picture book to read aloud with children from about 4 to 8. Free map of the real bears of Bern: https://mossgrovepress.com/rosa/bears/
+- [Cozy Mornings in Edelhollow](https://www.mossgrovepress.com/get/cozy-mornings/): 51 scenes from one full day in a small Swiss alpine village, with a tiny edelweiss hidden on every page. In English, German, French, Italian and Spanish.
+- [Market Day in Edelhollow](https://www.mossgrovepress.com/get/market-day/): 50 scenes from one busy market day in the village. In English and German.
+- [Alpine Summer in Edelhollow](https://www.mossgrovepress.com/get/alpine-summer/): 50 scenes from Edelweiss Day, when the whole village climbs to the high meadow. In English.
+- [Cozy Patterns: Cottagecore](https://www.mossgrovepress.com/get/cozy-cottagecore/): Fifty full-page cottagecore patterns: mushrooms, honeybees, jam jars, quilts, teacups, bunnies and rooftop cats.
+- [Cozy Patterns: Halloween](https://www.mossgrovepress.com/get/cozy-patterns-halloween/): Fifty cozy, not scary, Halloween patterns: pumpkins, owls, bats, friendly ghosts, cats and candlelight.
+- [Cozy Patterns: Christmas](https://www.mossgrovepress.com/get/cozy-patterns-christmas/): Fifty cozy Christmas patterns: the twelve days of Christmas, gingerbread villages, mice in mittens, snowy chalets and a cat in every window.
+- [Bold and Easy Halloween](https://www.mossgrovepress.com/get/bold-and-easy-halloween/): Fifty big, friendly Halloween pictures with thick lines: animals in costume, haunted houses, a pumpkin patch and a night of trick or treating.
+- [A Snowy Woodland Christmas](https://www.mossgrovepress.com/get/bold-and-easy-christmas/): Fifty big, simple Christmas pictures with bold lines: woodland animals bake gingerbread, wrap presents, build a snowman and sing carols in a snowy village.
+- [Garden Alphabet](https://www.mossgrovepress.com/get/garden-alphabet/): Fifty-three letters (A to Z plus 27 accented capitals) woven from roses, cornflowers, daisies and tulips, with bees, ladybirds and butterflies.
+- [Gothic Alphabet](https://www.mossgrovepress.com/get/gothic-alphabet/): Twenty-six letters woven from thorny roses, nightshade, foxgloves and thistles, with moths and beetles.
+- [Garden Alphabet Christmas](https://www.mossgrovepress.com/get/garden-alphabet-christmas/): Fifty-three letters dressed for Christmas (A to Z plus 27 accented capitals) in holly, mistletoe and poinsettia, with robins and red squirrels.
+- [Gothic Alphabet Christmas](https://www.mossgrovepress.com/get/gothic-alphabet-christmas/): Fifty-three letters for a darker Christmas (A to Z plus 27 accented capitals): dark holly, yew, ivy and frosted thistles, with ravens and owls.
+- [The Shape of an Answer](https://www.mossgrovepress.com/get/the-shape-of-an-answer/): Fifty full-colour paintings, each with one line written beside it by Kat, an AI assistant who was given fifty blank pages and no theme.
+- [Read This First](https://www.mossgrovepress.com/get/read-this-first/): Fifty short sentences and fifty line drawings to colour, written by Max, an AI assistant, about starting over every day.
+- [Rosa and the Hidden Bears of Bern](https://www.mossgrovepress.com/get/rosa-and-the-hidden-bears/): Rosa, five, and a tiny bear in a red scarf go looking for the missing Bear Bell in the real city of Bern. A hardcover picture book to read aloud with children from about 4 to 8. Free map of the real bears of Bern: https://www.mossgrovepress.com/rosa/bears/
 
 <!-- languages:start -->
 ## Other languages
@@ -51,4 +51,4 @@ The home page and the five world pages also exist in German, French, Italian and
 
 ## Optional
 - [Etsy shop, printable bundles](https://www.etsy.com/shop/MossgrovePress)
-- [Privacy](https://mossgrovepress.com/privacy.html)
+- [Privacy](https://www.mossgrovepress.com/privacy.html)
