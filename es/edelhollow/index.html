@@ -14,6 +14,13 @@
 <link rel="alternate" hreflang="x-default" href="https://www.mossgrovepress.com/edelhollow.html">
 <script>(function(){var M={"en": "/edelhollow.html", "de": "/de/edelhollow/", "fr": "/fr/edelhollow/", "it": "/it/edelhollow/", "es": "/es/edelhollow/"},L='es';try{var q=new URLSearchParams(location.search).get('lang');if(q&&M[q]&&q!==L){location.replace(M[q]+location.hash);return;}localStorage.setItem('mp_lang',L);}catch(e){}})();</script>
 <!-- lang-pages:end -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mossgrove Press">
+<meta property="og:title" content="Edelhollow | un mundo de Mossgrove Press">
+<meta property="og:description" content="Edelhollow: un acogedor pueblo de los Alpes suizos con catorce amigos animales. Libros para colorear, páginas gratis y todo el reparto, de Mossgrove Press.">
+<meta property="og:image" content="https://www.mossgrovepress.com/covers/en_front.jpg">
+<meta property="og:url" content="https://www.mossgrovepress.com/es/edelhollow/">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="description" content="Edelhollow: un acogedor pueblo de los Alpes suizos con catorce amigos animales. Libros para colorear, páginas gratis y todo el reparto, de Mossgrove Press.">
 <link rel="icon" type="image/png" sizes="64x64" href="/img/favicon-64.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
@@ -26,6 +33,7 @@
     --cream:#f8e9d5;
     --paper:#fffaf2;
     --accent:#6b8e5a;
+    --accent-text:#4f7340;
     --gold:#c98a3b;
     --muted:#7a6a5c;
     --border:#e6d6bd;
@@ -139,12 +147,12 @@
     text-transform:uppercase;
     letter-spacing:2px;
     font-size:13px;
-    color:var(--accent);
+    color:var(--accent-text);
     font-weight:700;
     font-family:'Baloo 2',sans-serif;
     margin-bottom:10px;
   }
-  h1{
+  h1,h2.book-h{
     font-size:38px;
     line-height:1.15;
     margin:0 0 6px;
@@ -214,7 +222,7 @@
   .free-card h3{margin:0 0 4px;font-size:19px;}
   .free-card p{margin:0 0 10px;font-size:15px;color:var(--muted);}
   .free-card .btn{font-size:15px;padding:9px 16px;}
-  .free-card .tag{display:inline-block;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--accent);font-weight:700;}
+  .free-card .tag{display:inline-block;font-size:13px;letter-spacing:1px;text-transform:uppercase;color:var(--accent-text);font-weight:700;}
   .download-grid{
     display:flex;
     gap:32px;
@@ -295,7 +303,7 @@
   footer a{color:var(--muted);text-decoration:underline;}
 
   @media (max-width:720px){
-    h1{font-size:30px;}
+    h1,h2.book-h{font-size:30px;}
   }
 
   /* Amazon store flags (added 2026-09-27) */
@@ -827,6 +835,7 @@
   <div id="cast-top" style="text-align:center;margin-bottom:44px;">
     <h1 data-i18n="top.welcome" style="margin-bottom:4px;">Bienvenido a Edelhollow</h1>
     <p class="subtitle" data-i18n="top.sub" style="margin-bottom:0;">Catorce amigos, un acogedor pueblo alpino.</p>
+    <p class="amz-aff" data-i18n="aff.disc" style="margin:10px auto 0;">Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
     <p class="series-line" data-i18n-html="top.series" style="max-width:640px;margin:14px auto 0;font-size:0.98rem;">Edelhollow es una serie de libros para colorear publicada por Mossgrove Press, una pequeña editorial independiente de Suiza. Tres libros hasta ahora: <a href="https://www.amazon.com/dp/B0HF7SYFY9?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener"><em>Cozy Mornings in Edelhollow</em></a>, <a href="https://www.amazon.com/dp/B0HGBSCZXH?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener"><em>Market Day in Edelhollow</em></a> y <a href="https://www.amazon.com/dp/B0HNSP712G?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener"><em>Alpine Summer in Edelhollow</em></a>, todos en tapa blanda en Amazon.</p>
   </div>
 
@@ -836,7 +845,7 @@
       <!-- ENGLISH -->
       <div class="lang-block" data-lang="en" hidden>
         <div class="kicker">Book One &middot; A Mossgrove Press Original</div>
-        <h1>Cozy Mornings in Edelhollow</h1>
+        <h2 class="book-h">Cozy Mornings in Edelhollow</h2>
         <p class="subtitle">A Cozy Alpine Coloring Book for Kids and Grown-Ups</p>
         <p class="desc">Welcome to Edelhollow, a cozy alpine village where fourteen animal friends are waiting to meet you. <em>Cozy Mornings in Edelhollow</em> is a gentle, richly-illustrated coloring book that follows a full day in a small Swiss-alpine village, from sunrise to starlight.</p>
         <ul class="bullets">
@@ -848,14 +857,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HF7SYFY9?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Buy on Amazon</a>
           <p class="amz-note">Amazon will take you to the store for your country.</p>
-          <p class="amz-aff">As an Amazon Associate I earn from qualifying purchases.</p>
         </div>
       </div>
 
       <!-- GERMAN -->
       <div class="lang-block" data-lang="de" hidden>
         <div class="kicker">Band Eins &middot; Ein Mossgrove Press Original</div>
-        <h1>Gemütliche Morgen in Edelhollow</h1>
+        <h2 class="book-h">Gemütliche Morgen in Edelhollow</h2>
         <p class="subtitle">Ein gemütliches Alpen-Malbuch für Kinder und Erwachsene</p>
         <p class="desc">Willkommen in Edelhollow, einem gemütlichen Alpendorf, in dem vierzehn tierische Freunde auf dich warten. „Gemütliche Morgen in Edelhollow" ist ein liebevoll gezeichnetes Ausmalbuch, das einen ganzen Tag in einem kleinen Schweizer Alpendorf begleitet.</p>
         <ul class="bullets">
@@ -867,14 +875,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HFFRRL9L?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Bei Amazon kaufen</a>
           <p class="amz-note">Amazon leitet dich zum Shop deines Landes weiter.</p>
-          <p class="amz-aff">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>
         </div>
       </div>
 
       <!-- SPANISH -->
       <div class="lang-block" data-lang="es">
         <div class="kicker">Libro Uno &middot; Un original de Mossgrove Press</div>
-        <h1>Las agradables mañanas en Edelhollow</h1>
+        <h2 class="book-h">Las agradables mañanas en Edelhollow</h2>
         <p class="subtitle">Un libro para colorear acogedor de los Alpes para niños y adultos</p>
         <p class="desc">Bienvenidos a Edelhollow, un acogedor pueblo alpino donde catorce amigos animales os están esperando. "Las agradables mañanas en Edelhollow" es un libro para colorear tierno y ricamente ilustrado que sigue un día completo en un pequeño pueblo alpino suizo.</p>
         <ul class="bullets">
@@ -886,14 +893,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HG4Y8ML9?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Comprar en Amazon</a>
           <p class="amz-note">Amazon te lleva a la tienda de tu país.</p>
-          <p class="amz-aff">Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
         </div>
       </div>
 
       <!-- ITALIAN -->
       <div class="lang-block" data-lang="it" hidden>
         <div class="kicker">Libro Uno &middot; Un originale Mossgrove Press</div>
-        <h1>Le piacevoli mattine a Edelhollow</h1>
+        <h2 class="book-h">Le piacevoli mattine a Edelhollow</h2>
         <p class="subtitle">Un libro da colorare cozy delle Alpi per bambini e adulti</p>
         <p class="desc">Benvenuti a Edelhollow, un accogliente villaggio alpino dove quattordici amici animali vi stanno aspettando. "Le piacevoli mattine a Edelhollow" è un libro da colorare dolce e riccamente illustrato che segue un'intera giornata in un piccolo villaggio alpino svizzero.</p>
         <ul class="bullets">
@@ -905,14 +911,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HFFS7C76?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Acquista su Amazon</a>
           <p class="amz-note">Amazon ti porta al negozio del tuo paese.</p>
-          <p class="amz-aff">In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei.</p>
         </div>
       </div>
 
       <!-- FRENCH -->
       <div class="lang-block" data-lang="fr" hidden>
         <div class="kicker">Tome 1 &middot; Un original de Mossgrove Press</div>
-        <h1>Matins Cosy à Edelhollow</h1>
+        <h2 class="book-h">Matins Cosy à Edelhollow</h2>
         <p class="subtitle">Un livre de coloriage cosy des Alpes pour enfants et adultes</p>
         <p class="desc">Bienvenue à Edelhollow, un village alpin cosy où quatorze amis se réunissent pour vous accueillir. « Matins Cosy à Edelhollow » est un livre de coloriage doux et richement illustré qui suit une journée complète dans un petit village alpin suisse.</p>
         <ul class="bullets">
@@ -924,7 +929,6 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HFFWNQFX?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Acheter sur Amazon</a>
           <p class="amz-note">Amazon vous emmène vers la boutique de votre pays.</p>
-          <p class="amz-aff">En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>
         </div>
       </div>
 
@@ -944,7 +948,7 @@
       <!-- ENGLISH -->
       <div class="lang-block" data-lang="en" hidden>
         <div class="kicker">Book Two &middot; A Mossgrove Press Original</div>
-        <h1>Market Day in Edelhollow</h1>
+        <h2 class="book-h">Market Day in Edelhollow</h2>
         <p class="subtitle">A Cozy Alpine Coloring Book for Kids and Grown-Ups</p>
         <p class="desc">Welcome back to Edelhollow. Today is Market Day, and the whole village is out in the square: Pip lighting his oven before dawn, Nutmeg racing along the rooftops with a forgotten basket, Rosa parading a prize pumpkin, and Emily watching the first streetlamp come on as the day winds down.</p>
         <ul class="bullets">
@@ -956,14 +960,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HGBSCZXH?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Buy on Amazon</a>
           <p class="amz-note">Amazon will take you to the store for your country.</p>
-          <p class="amz-aff">As an Amazon Associate I earn from qualifying purchases.</p>
         </div>
       </div>
 
       <!-- GERMAN -->
       <div class="lang-block" data-lang="de" hidden>
         <div class="kicker">Band Zwei &middot; Ein Mossgrove Press Original</div>
-        <h1>Markttag in Edelhollow</h1>
+        <h2 class="book-h">Markttag in Edelhollow</h2>
         <p class="subtitle">Ein gemütliches Alpen-Malbuch für Kinder und Erwachsene</p>
         <p class="desc">Willkommen zurück in Edelhollow. Heute ist Markttag, und das ganze Dorf ist auf dem Platz unterwegs: Der Igel Pip heizt vor Sonnenaufgang seinen Ofen an, das Eichhörnchen Nutmeg saust mit einem vergessenen Korb über die Dächer, Rosa führt ihren Preiskürbis stolz durchs Dorf, und Emily beobachtet vom Dach aus, wie die erste Laterne angeht.</p>
         <ul class="bullets">
@@ -975,14 +978,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HHX73DSJ?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Bei Amazon kaufen</a>
           <p class="amz-note">Amazon leitet dich zum Shop deines Landes weiter.</p>
-          <p class="amz-aff">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>
         </div>
       </div>
 
       <!-- SPANISH -->
       <div class="lang-block" data-lang="es">
         <div class="kicker">Libro Dos &middot; Un original de Mossgrove Press</div>
-        <h1>Día de mercado en Edelhollow</h1>
+        <h2 class="book-h">Día de mercado en Edelhollow</h2>
         <p class="subtitle">Un libro para colorear acogedor de los Alpes para niños y adultos</p>
         <p class="desc">Bienvenidos de nuevo a Edelhollow. Hoy es día de mercado, y todo el pueblo está en la plaza.</p>
         <ul class="bullets">
@@ -994,14 +996,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HTCDS7VZ?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Comprar en Amazon</a>
           <p class="amz-note">Amazon te lleva a la tienda de tu país.</p>
-          <p class="amz-aff">Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
         </div>
       </div>
 
       <!-- ITALIAN -->
       <div class="lang-block" data-lang="it" hidden>
         <div class="kicker">Libro Due &middot; Un originale Mossgrove Press</div>
-        <h1>Giorno di mercato a Edelhollow</h1>
+        <h2 class="book-h">Giorno di mercato a Edelhollow</h2>
         <p class="subtitle">Un libro da colorare cozy delle Alpi per bambini e adulti</p>
         <p class="desc">Bentornati a Edelhollow. Oggi è giorno di mercato, e tutto il villaggio è in piazza.</p>
         <ul class="bullets">
@@ -1013,14 +1014,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HTJTZNJH?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Acquista su Amazon</a>
           <p class="amz-note">Amazon ti porta al negozio del tuo paese.</p>
-          <p class="amz-aff">In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei.</p>
         </div>
       </div>
 
       <!-- FRENCH -->
       <div class="lang-block" data-lang="fr" hidden>
         <div class="kicker">Tome 2 &middot; Un original de Mossgrove Press</div>
-        <h1>Jour de marché à Edelhollow</h1>
+        <h2 class="book-h">Jour de marché à Edelhollow</h2>
         <p class="subtitle">Un livre de coloriage cosy des Alpes pour enfants et adultes</p>
         <p class="desc">Bienvenue de nouveau à Edelhollow. C'est aujourd'hui le jour de marché, et tout le village est dehors sur la place.</p>
         <ul class="bullets">
@@ -1032,7 +1032,6 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HGBSCZXH?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Acheter sur Amazon</a>
           <p class="amz-note">Amazon vous emmène vers la boutique de votre pays. Ce livre est disponible en anglais.</p>
-          <p class="amz-aff">En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>
         </div>
       </div>
 
@@ -1050,7 +1049,7 @@
       <!-- ENGLISH -->
       <div class="lang-block" data-lang="en" hidden>
         <div class="kicker">Book Three &middot; A Mossgrove Press Original</div>
-        <h1>Alpine Summer in Edelhollow</h1>
+        <h2 class="book-h">Alpine Summer in Edelhollow</h2>
         <p class="subtitle">A Cozy Alpine Coloring Book for Kids and Grown-Ups</p>
         <p class="desc">Welcome back to Edelhollow. Summer has come to the mountains, and today is Edelweiss Day, the one day a year when the whole village climbs to the high meadow to welcome the herd home: Old Anton testing the wind on the ridge, Hazel in a standoff with the goats over the last cider barrel, Bo puffing at an alphorn twice his length, and the whole gang round the embers with raclette when the light fades.</p>
         <ul class="bullets">
@@ -1062,14 +1061,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HNSP712G?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Buy on Amazon</a>
           <p class="amz-note">Amazon will take you to the store for your country.</p>
-          <p class="amz-aff">As an Amazon Associate I earn from qualifying purchases.</p>
         </div>
       </div>
 
       <!-- GERMAN -->
       <div class="lang-block" data-lang="de" hidden>
         <div class="kicker">Band Drei &middot; Ein Mossgrove Press Original</div>
-        <h1>Alpine Summer in Edelhollow</h1>
+        <h2 class="book-h">Alpine Summer in Edelhollow</h2>
         <p class="subtitle">Ein gemütliches Alpen-Malbuch für Kinder und Erwachsene</p>
         <p class="desc">Willkommen zurück in Edelhollow. Der Sommer ist in die Berge gekommen, und heute ist Edelweisstag: Einmal im Jahr steigt das ganze Dorf zur Hochweide hinauf, um die Herde heimzuholen. Der alte Anton prüft auf dem Grat den Wind, Hazel streitet mit den Ziegen um das letzte Mostfass, Bo bläst in ein Alphorn, das doppelt so lang ist wie er, und am Abend sitzen alle mit Raclette an der Glut.</p>
         <ul class="bullets">
@@ -1081,14 +1079,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HNSP712G?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Bei Amazon kaufen</a>
           <p class="amz-note">Amazon leitet dich zum Shop deines Landes weiter. Dieses Buch gibt es bisher nur auf Englisch.</p>
-          <p class="amz-aff">Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>
         </div>
       </div>
 
       <!-- SPANISH -->
       <div class="lang-block" data-lang="es">
         <div class="kicker">Libro Tres &middot; Un original de Mossgrove Press</div>
-        <h1>Alpine Summer in Edelhollow</h1>
+        <h2 class="book-h">Alpine Summer in Edelhollow</h2>
         <p class="subtitle">Un libro para colorear acogedor de los Alpes para niños y adultos</p>
         <p class="desc">Bienvenidos de nuevo a Edelhollow. El verano ha llegado a las montañas y hoy es el Día del Edelweiss, el único día del año en que todo el pueblo sube al prado alto para traer el rebaño a casa.</p>
         <ul class="bullets">
@@ -1100,14 +1097,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HNSP712G?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Comprar en Amazon</a>
           <p class="amz-note">Amazon te lleva a la tienda de tu país. Por ahora, este libro solo está disponible en inglés.</p>
-          <p class="amz-aff">Como Afiliado de Amazon, obtengo ingresos por las compras adscritas que cumplen los requisitos aplicables.</p>
         </div>
       </div>
 
       <!-- ITALIAN -->
       <div class="lang-block" data-lang="it" hidden>
         <div class="kicker">Libro Tre &middot; Un originale Mossgrove Press</div>
-        <h1>Alpine Summer in Edelhollow</h1>
+        <h2 class="book-h">Alpine Summer in Edelhollow</h2>
         <p class="subtitle">Un libro da colorare cozy delle Alpi per bambini e adulti</p>
         <p class="desc">Bentornati a Edelhollow. L'estate è arrivata in montagna e oggi è il Giorno della Stella Alpina, l'unico giorno dell'anno in cui tutto il villaggio sale all'alpeggio per riportare a casa la mandria.</p>
         <ul class="bullets">
@@ -1119,14 +1115,13 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HNSP712G?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Acquista su Amazon</a>
           <p class="amz-note">Amazon ti porta al negozio del tuo paese. Per ora questo libro è disponibile solo in inglese.</p>
-          <p class="amz-aff">In qualità di Affiliato Amazon, ricevo un guadagno dagli acquisti idonei.</p>
         </div>
       </div>
 
       <!-- FRENCH -->
       <div class="lang-block" data-lang="fr" hidden>
         <div class="kicker">Tome 3 &middot; Un original de Mossgrove Press</div>
-        <h1>Alpine Summer in Edelhollow</h1>
+        <h2 class="book-h">Alpine Summer in Edelhollow</h2>
         <p class="subtitle">Un livre de coloriage cosy des Alpes pour enfants et adultes</p>
         <p class="desc">Bienvenue de nouveau à Edelhollow. L'été est arrivé dans les montagnes, et c'est aujourd'hui le jour de l'Edelweiss, le seul jour de l'année où tout le village monte à l'alpage pour ramener le troupeau.</p>
         <ul class="bullets">
@@ -1138,7 +1133,6 @@
         <div class="amz">
           <a class="amz-buy" href="https://www.amazon.com/dp/B0HNSP712G?tag=mossgrovepres-20" target="_blank" rel="sponsored noopener">Acheter sur Amazon</a>
           <p class="amz-note">Amazon vous emmène vers la boutique de votre pays. Pour l'instant, ce livre n'existe qu'en anglais.</p>
-          <p class="amz-aff">En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises.</p>
         </div>
       </div>
 
@@ -1254,7 +1248,7 @@
                             <img class="successicon" src="https://zcv2-zcmp.maillist-manage.eu/images/challangeiconenable.jpg" align="absmiddle">
                           </td>
                           <td>
-                            <span id="signupSuccessMsg" style="color: var(--accent); font-family: 'EB Garamond', serif; font-size: 14px;word-break:break-word">&nbsp;&nbsp;Thank you for signing up</span>
+                            <span id="signupSuccessMsg" style="color: var(--accent-text); font-family: 'EB Garamond', serif; font-size: 14px;word-break:break-word">&nbsp;&nbsp;Thank you for signing up</span>
                           </td>
                         </tr>
                       </tbody>
