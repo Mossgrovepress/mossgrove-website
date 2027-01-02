@@ -53,7 +53,8 @@ h1,h2,h3{font-family:'Fraunces',Georgia,serif;line-height:1.1;margin:0;}
 .scallop{height:22px;margin:40px 0 0;background:radial-gradient(circle at 11px -2px,transparent 12px,var(--kraft) 13px) 0 0/22px 22px repeat-x;}
 .shelf{background:var(--kraft);padding:34px 0 46px;}
 .shelf h2{text-align:center;font-size:34px;margin-bottom:24px;}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,1fr);}}
 .rc{position:relative;display:block;text-decoration:none;background:var(--card);padding:12px 12px 16px;border-radius:4px;box-shadow:0 14px 28px rgba(60,40,20,.25);transition:transform .2s;}
 .rc:nth-child(1){transform:rotate(-2deg);} .rc:nth-child(2){transform:rotate(1.5deg);} .rc:nth-child(3){transform:rotate(-1deg);}
 .rc:hover,.rc:focus-visible{transform:rotate(0) translateY(-6px);}
@@ -118,6 +119,7 @@ body.m-eu .u-eu{display:inline;} body.m-us .u-us{display:inline;}
 .sauce b{font-family:'Fraunces',serif;font-size:19px;}
 .sauce p{font-size:14px;color:var(--muted);margin:4px 0 0;}
 @media(max-width:560px){.sauces{grid-template-columns:1fr;}}
+.gearlist{margin:0 0 18px;padding-left:20px;}
 .note{border-radius:12px;padding:14px 18px;margin:16px 0;font-size:15px;}
 .note.green{background:#e8efe3;} .note.safe{background:#fbe8e6;} .note.plain{background:var(--card);box-shadow:0 0 0 1px var(--line);}
 .note b{font-family:'Fraunces',serif;}
@@ -160,7 +162,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 22px 60p
 <style>.home-bar{max-width:1240px;margin:0 auto;padding:12px 16px 0;box-sizing:border-box;}.home-btn{display:inline-flex;align-items:center;gap:6px;padding:8px 18px;border-radius:999px;background:#33393f;color:#fbf9f4 !important;text-decoration:none !important;font-family:inherit;font-weight:700;font-size:15px;line-height:1.2;box-shadow:0 2px 6px rgba(0,0,0,.14);transition:background .15s;}.home-btn:hover,.home-btn:focus-visible{background:#5b7285;}</style>
 <a class="home-btn" href="/" data-home-btn aria-label="Mossgrove Press Home">&larr; Home</a>
 <!-- home-btn:end -->
-    <nav class="jump" aria-label="Recipes"><a href="#fondue-chinoise">Fondue chinoise</a><a href="#cordon-bleu">Cordon bleu</a><a href="#kings-cake">Kings cake</a></nav>
+    <nav class="jump" aria-label="Recipes"><a href="#fondue-chinoise">Fondue chinoise</a><a href="#cordon-bleu">Cordon bleu</a><a href="#kings-cake">Kings cake</a><a href="#aelplermagronen">Älplermagronen</a></nav>
   </div>
 
   <section class="hero">
@@ -184,6 +186,7 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 22px 60p
       <a class="rc" href="#fondue-chinoise"><span class="tag">Christmas</span><img src="img/fondue-chinoise_v1.jpg" alt="Paper fondue chinoise table seen from above" width="720" height="1280"><b>Fondue chinoise</b><small>Serves 4 · the whole evening</small></a>
       <a class="rc" href="#cordon-bleu"><img src="img/cordon-bleu_v1.jpg" alt="Three paper cordon bleu frying in a black pan" width="720" height="1280"><b>Cordon bleu</b><small>Serves 4 · 45 minutes</small></a>
       <a class="rc" href="#kings-cake"><span class="tag">6 January</span><img src="img/kings-cake_v1.jpg" alt="A paper Kings cake with a little king inside" width="720" height="1280"><b>Kings cake</b><small>7 buns · about 3 hours</small></a>
+      <a class="rc" href="#aelplermagronen"><img src="img/aelplermagronen_v1.jpg" alt="A paper diner looks doubtfully at a jar of apple sauce next to a bowl of macaroni, potatoes and fried onions." width="720" height="1280" style="object-position:50% 70%"><b>Älplermagronen</b><small>Serves 4 · About 35 minutes</small></a>
     </div>
   </div>
 </section>
@@ -475,6 +478,68 @@ footer{text-align:center;color:var(--muted);font-size:13px;padding:40px 22px 60p
             <li>Don't taste the raw dough.</li>
           </ul></div>
         <div class="note plain"><b>Allergies.</b> Wheat, milk, egg and almonds. Nut allergy? No almonds at all, inside or on top, and check the labels for traces. Ask about peanut and bean allergies before you use a bean.</div>
+      </div>
+    </div>
+  </article>
+
+  <!-- ================= ÄLPLERMAGRONEN ================= -->
+  <article class="recipe" id="aelplermagronen">
+    <div class="rhead">
+      <div>
+        <h2>Älplermagronen</h2>
+        <p><em>The Älpler's macaroni: pasta and potatoes, soft in cream and melted cheese, with fried onions on top and apple sauce on the side.</em></p>
+        <div class="chips"><span>Serves 4</span><span>About 35 minutes</span></div>
+      </div>
+      <div class="photo"><img style="aspect-ratio:3/4;object-position:50% 80%" src="img/aelplermagronen_v1.jpg" alt="A paper diner looks doubtfully at a jar of apple sauce next to a bowl of macaroni, potatoes and fried onions." width="720" height="1280" loading="lazy"></div>
+    </div>
+
+    <div class="body">
+      <aside class="list" id="list-aelpler">
+        <h3>What you need</h3>
+        <ul class="gearlist">
+          <li>A large, wide pot with a lid</li>
+          <li>A frying pan for the onions, and a second one if you add bacon</li>
+          <li>A cheese grater</li>
+          <li>Only for the oven way: an oven dish and a colander</li>
+        </ul>
+        <h3>Shopping list</h3>
+        <label><input type="checkbox"><span><b><span class="u-eu">250 g</span><span class="u-us">9 oz</span> short tube pasta.</b> In Switzerland: Älplermagronen or Hörnli. Anywhere else: macaroni, or short penne.</span></label>
+        <label><input type="checkbox"><span><b><span class="u-eu">400 g</span><span class="u-us">14 oz</span> firm, waxy potatoes</b> (in the US: red or new potatoes, or Yukon Gold; not russet)</span></label>
+        <label><input type="checkbox"><span><b><span class="u-eu">2 dl</span><span class="u-us">3/4 cup + 2 tbsp</span> cream</b> (in the US: heavy cream or whipping cream)</span></label>
+        <label><input type="checkbox"><span><b><span class="u-eu">5 dl</span><span class="u-us">2 cups + 2 tbsp</span> vegetable broth</b></span></label>
+        <label><input type="checkbox"><span><b><span class="u-eu">150 g</span><span class="u-us">5 oz</span> Gruyère</b>. Any strong Swiss mountain cheese works: Sbrinz and Appenzeller are used too.</span></label>
+        <label><input type="checkbox"><span><b>2 onions</b>, medium</span></label>
+        <label><input type="checkbox"><span><b>Butter</b> for the onions, enough to coat the frying pan</span></label>
+        <label><input type="checkbox"><span><b>Salt and pepper</b></span></label>
+        <label><input type="checkbox"><span><b>To serve:</b> apple sauce, a small bowl for each person</span></label>
+        <label><input type="checkbox"><span><b>If you like:</b> <span class="u-eu">100 to 150 g</span><span class="u-us">4 to 5 oz</span> bacon, see below</span></label>
+        <button type="button" class="print" data-print="list-aelpler">Print the shopping list</button>
+      </aside>
+
+      <div class="steps">
+        <h3>Step by step</h3>
+        <ol>
+          <li><b>Get ready.</b> Peel the potatoes and cut them into small cubes, about <span class="u-eu">2 cm</span><span class="u-us">3/4 inch</span>. Peel the onions and slice them into thin rings. Grate the cheese.</li>
+          <li><b>Start the pot.</b> Pour the cream and the broth into the large pot and bring them to a boil. Add the potato cubes, turn the heat down, put the lid on and cook them gently for 5 minutes.</li>
+          <li><b>Fry the onions while the pot cooks.</b> Melt the butter in the frying pan over medium heat. Fry the onion rings, stirring now and then, for about 10 minutes, until they are golden brown. Take the pan off the heat.</li>
+          <li><b>Add the pasta to the pot.</b> When the potatoes have had their 5 minutes, stir in the pasta. Cook it without the lid on medium heat for about 10 minutes, stirring often so nothing sticks to the bottom. It is ready when the pasta and the potatoes are soft and most of the liquid is gone. What is left should be a creamy sauce.</li>
+          <li><b>Add the cheese.</b> Take the pot off the heat. Stir in the grated cheese, put the lid on and let it stand for about 5 minutes, until the cheese has melted. Taste it, then add salt and pepper. Go easy on the salt: the broth and the cheese are salty already.</li>
+          <li><b>Serve.</b> Spoon it onto plates, put the fried onions on top, and serve the apple sauce on the side.</li>
+        </ol>
+
+        <h3>The oven way</h3>
+        <p><em>Almost half of the Swiss recipes we compared finish it in the oven. You get a baked top.</em></p>
+        <ol>
+          <li>Heat the oven to <span class="u-eu">200 °C</span><span class="u-us">400 °F</span>. Get the potatoes, onions and cheese ready as in step 1 above.</li>
+          <li>Boil the potato cubes in plenty of salted water for 5 minutes. Add the pasta to the same water and cook both until soft, about 8 to 10 minutes. Drain. You don't need the broth for this way.</li>
+          <li>Put half of the pasta and potatoes into an oven dish and scatter over half of the cheese. Then the rest of the pasta and potatoes, and the rest of the cheese. Season with salt and pepper and pour the cream over everything.</li>
+          <li>Bake for about 20 minutes, until the cheese has melted and the top starts to brown. Fry the onions meanwhile, as in step 3 above.</li>
+          <li>Put the fried onions on top and serve with apple sauce.</li>
+        </ol>
+
+        <div class="note plain"><b>With bacon</b><br>Four of the eleven recipes add bacon. Cut <span class="u-eu">100 to 150 g</span><span class="u-us">4 to 5 oz</span> of bacon into small strips, fry them in a pan of their own until crisp, and put them on top with the onions.</div>
+        <div class="note green"><b>Why apple sauce?</b><br>In German-speaking Switzerland, apple usually comes with the dish: nine of the eleven recipes we compared serve apple in some form, most often as sauce or compote. Nobody we read says why. Try one forkful with and one without.</div>
+        <div class="note safe" id="aelplermagronen-allergies"><b>Allergies</b><br>Gluten (pasta), milk (cream, cheese, butter). Celery in many broths. Some pasta contains egg. Check the labels.</div>
       </div>
     </div>
   </article>
